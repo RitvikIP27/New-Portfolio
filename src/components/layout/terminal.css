@@ -1,0 +1,42 @@
+.terminal-container {
+  max-width: 1100px;
+  margin: 80px auto;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #0d1117;
+  border: 1px solid rgba(0, 255, 120, 0.2);
+  box-shadow: 0 0 30px rgba(0, 255, 120, 0.15);
+}
+
+.terminal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 16px;
+  background: #161b22;
+}
+
+.dots {
+  display: flex;
+  gap: 8px;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+}
+
+.red { background: #ff5f56; }
+.yellow { background: #ffbd2e; }
+.green { background: #27c93f; }
+
+.terminal-title {
+  font-size: 0.85rem;
+  font-family: monospace;
+  color: #00ff88;
+}
+
+.terminal-body {
+  padding: 60px 40px;
+}
